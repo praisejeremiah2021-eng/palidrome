@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input id="userInput" type="text" placeholder="Enter the desired word">
+    <button id="btn">Check</button>
+</body>
+<script>
+    const btnCheck = document.getElementById('btn')
+    btnCheck.addEventListener('click', () => {
+        if (userInput.value !== '') {
+            userInput.innerHTML = ''
+            userInput.innerHTML = `<div class:'success text-center'>Input Cannot Be Empty`
+        } else {
+            alert('working')
+        }
+    } 
+    );
+</script>
+</html>
